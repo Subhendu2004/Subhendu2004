@@ -11,7 +11,6 @@
 
 - 🔭 I’m currently working on Final-Year College Project **Encryption, Image Steganography, Machine Learning, Structured Encoding**
 
-- 👨‍💻 All of my projects are available at [https://portfolio-website-rho-five-72.vercel.app/](https://portfolio-website-rho-five-72.vercel.app/)
 
 - 💬 Ask me about **Web Development,Machine Learning, Data Analytics.**
 
